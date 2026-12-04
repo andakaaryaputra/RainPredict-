@@ -1,0 +1,28 @@
+{
+  "model": "Random Forest",
+  "params": {
+    "randomforestclassifier__max_depth": 12,
+    "randomforestclassifier__min_samples_leaf": 5
+  },
+  "features": [
+    "lag0",
+    "lag1",
+    "lag2",
+    "lag3",
+    "lag4",
+    "lag5",
+    "lag6",
+    "sum3",
+    "sum7",
+    "sum30",
+    "wetfrac7",
+    "wetfrac30",
+    "days_since_wet",
+    "doy_sin",
+    "doy_cos",
+    "month"
+  ],
+  "seed": 42,
+  "selected_on": "val macro-F1",
+  "val_macro_f1": 0.306
+}

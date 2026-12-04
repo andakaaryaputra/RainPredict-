@@ -1,0 +1,16 @@
+{
+  "classes": [
+    "Tidak hujan (<1)",
+    "Ringan (1-<20)",
+    "Sedang (20-<50)",
+    "Lebat+ (>=50)"
+  ],
+  "bins_mm": [
+    0,
+    1,
+    20,
+    50,
+    "inf"
+  ],
+  "wet_threshold_mm": 1.0
+}
