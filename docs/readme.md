@@ -73,7 +73,7 @@ Missing rainfall observations were not replaced with mean, median, or interpolat
 | Development Environment | Jupyter Notebook |
 | Version Control | Git, GitHub |
 
-## 🔄 Project Workflow
+## Project Workflow
 
 The project was organized into six development stages.
 
@@ -256,7 +256,7 @@ RainPredict-/
 └── requirements.txt
 ```
 
-## ⚙️ Installation & Usage
+## Installation & Usage
 
 ### 1. Clone the Repository
 
